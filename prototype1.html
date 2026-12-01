@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YesMadam Wrapped 2026: all cohorts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Playfair+Display:ital,wght@1,700;1,900&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;background:#F4F1EC;font-family:'DM Sans',system-ui,sans-serif;display:flex;justify-content:center;align-items:flex-start;min-height:100vh;padding:24px 12px;box-sizing:border-box}
+  button{font:inherit;cursor:pointer;border:0;background:none;color:inherit;padding:0}
+  button:focus-visible{outline:3px solid #B8123F;outline-offset:3px}
+  #phone{width:390px;max-width:100%;height:780px;box-sizing:border-box;position:relative;overflow:hidden;display:flex;flex-direction:column;background:#FCF5F1;color:#1C1517;border-radius:28px;box-shadow:0 12px 40px rgba(75,15,32,.18)}
+  .top{padding:12px 12px 0 22px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .logo{font-weight:800;font-size:13px;letter-spacing:.02em;white-space:nowrap}
+  .logo span{color:#B8123F}
+  .chips{display:flex;gap:3px;background:#F3E3E7;border-radius:20px;padding:3px}
+  .chip{min-height:30px;padding:0 9px;border-radius:16px;font-size:11px;font-weight:800;background:transparent;color:#4B0F20;white-space:nowrap}
+  .chip.on{background:#B8123F;color:#FFF6F2}
+  .prog{margin:12px 22px 0;display:flex;gap:4px}
+  .prog div{flex:1;height:4px;border-radius:2px;background:#EBD0D6}
+  .prog div.on{background:#B8123F}
+  .body{flex:1;min-height:0;display:flex;flex-direction:column;padding:0 22px;position:relative}
+  .eyebrow{margin-top:18px;font-size:12px;font-weight:800;letter-spacing:.16em;color:#6B4B54}
+  .eyebrow.red{color:#B8123F;letter-spacing:.18em}
+  .zero{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:900;color:#B8123F;letter-spacing:-.04em;white-space:nowrap;line-height:.8}
+  .word{margin:6px 0 0;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;color:#4B0F20;line-height:1.02}
+  .sub{margin:14px 0 0;font-size:18px;line-height:1.4;max-width:340px}
+  .intro{display:flex;flex-direction:column;align-items:center;text-align:center;flex:1}
+  .statement{margin:10px 0 0;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:900;font-size:30px;line-height:1.1;color:#4B0F20;max-width:330px}
+  .btnrow{display:flex;gap:10px;width:100%}
+  .outline{flex:1;min-height:52px;border-radius:26px;border:2px solid #B8123F;color:#4B0F20;font-weight:800;font-size:16px;background:transparent}
+  .solid{min-height:56px;border-radius:28px;background:#B8123F;color:#FFF6F2;font-weight:800;font-size:17px;flex:1}
+  .nav{height:112px;box-sizing:border-box;padding:10px 22px 26px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
+  .navrow{display:flex;gap:10px}
+  .back{width:56px;min-height:56px;border-radius:28px;border:2px solid #B8123F;display:flex;align-items:center;justify-content:center;color:#4B0F20}
+  .bars{margin-top:20px;display:flex;flex-direction:column;gap:12px}
+  .bar-h{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:#4B0F20}
+  .bar{margin-top:6px;height:14px;border-radius:7px;background:#F3E3E7;overflow:hidden}
+  .bar i{display:block;height:14px;border-radius:7px;animation:grow .9s .3s both}
+  @keyframes grow{from{width:0}}
+  .km{margin-top:22px;border-radius:20px;background:#4B0F20;color:#FFF6F2;padding:18px}
+  .km small{font-size:12px;font-weight:800;letter-spacing:.08em;color:#F6D5DD;display:block}
+  .km b{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:900;font-size:44px;line-height:1;display:block;margin-top:6px}
+  .end{display:flex;flex-direction:column;flex:1;align-items:center;text-align:center}
+  .badge{margin-top:12px;position:relative;width:128px;height:128px;display:flex;align-items:center;justify-content:center}
+  .badge svg{position:absolute;inset:0}
+  .badge div{position:relative;color:#FFF6F2;font-size:11px;font-weight:900;letter-spacing:.08em;line-height:1.25}
+  .ptitle{margin:14px 0 0;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:900;font-size:36px;line-height:1.04;color:#4B0F20}
+  .pstat{margin:8px 0 0;font-size:15px;line-height:1.4;color:#6B4B54;max-width:300px}
+  .ticket{margin-top:16px;width:100%;box-sizing:border-box;display:flex;border-radius:20px;overflow:hidden;background:#4B0F20;color:#FFF6F2;box-shadow:0 14px 30px rgba(75,15,32,.28);text-align:left}
+  .ticket .l{flex:1;padding:16px}
+  .ticket .l small{font-size:10px;font-weight:900;letter-spacing:.16em;color:#F6D5DD;display:block}
+  .ticket .l h3{margin:10px 0 0;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:900;font-size:22px;line-height:1.1}
+  .ticket .l p{margin:6px 0 0;font-size:12px;color:#F6D5DD}
+  .ticket .r{width:96px;border-left:2px dashed rgba(255,246,242,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px 8px;box-sizing:border-box}
+  .ticket .r b{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:900;font-size:54px;line-height:.9;color:#FF8FAA}
+  .ticket .r span{margin-top:4px;font-size:10px;font-weight:800;letter-spacing:.1em;color:#F6D5DD}
+  .shareline{margin:12px 0 0;font-size:13px;color:#6B4B54}
+  .pair{display:flex;gap:8px}
+  .pair button{flex:1;min-height:52px;border-radius:26px;font-weight:800;font-size:14px}
+  .pair .o{border:2px solid #B8123F;color:#4B0F20;background:transparent}
+  .pair .s{background:#B8123F;color:#FFF6F2}
+  .drift{animation:drift 4s ease-in-out infinite}
+  @keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes slam{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.04);opacity:1}100%{transform:scale(1);opacity:1}}
+  .rise{animation:rise .55s both}
+  .slam{animation:slam .8s cubic-bezier(.2,1.2,.4,1) both}
+  @media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+</head>
+<body>
+<div id="phone" aria-live="polite"></div>
+<script>
+(function () {
+  var NAME = 'Richa';
+  var AVG = 160, MAXM = 320, KM_AVG = '85 km';
+
+  var COHORTS = [
+    { id: 'nonbooker', label: '0 bookings' },
+    { id: 'light', label: '1–2' },
+    { id: 'regular', label: '3+' },
+    { id: 'loyal', label: '7+' }
+  ];
+  var INTRO = {
+    nonbooker: { statement: NAME + ', you had zero bookings.', sub: NAME + ', the moments worth remembering have not happened yet.' },
+    light: { statement: NAME + ', you had 1 to 2 bookings.', sub: NAME + ', looks like someone tried making time for themselves, but again got busy.' },
+    regular: { statement: NAME + ', you had 3+ bookings.', sub: NAME + ', we know you love us. We are friends, and you are way ahead of others :)' },
+    loyal: { statement: NAME + ', you had 7+ bookings.', sub: NAME + ', one of our most committed and loyal customers. We are who we are because of you.' }
+  };
+  var REPLY = { yes: 'Good. Then here is what it looked like.', no: 'Fair. Let us show you the record.' };
+  var COPY = {
+    dullness: {
+      nonbooker: { u: 0, sub: 'Glowing takes time :)' },
+      light: { u: 60, sub: 'In the right direction, could have done better.' },
+      regular: { u: 180, sub: 'Yeah, above average. Way ahead, glowing and radiating.' },
+      loyal: { u: 320, sub: "That's what we call commitment to self-care. Quite a committed relationship." }
+    },
+    stress: {
+      nonbooker: { u: 0, sub: 'Stress got all your time. Spa got none.' },
+      light: { u: 60, sub: "That was a nice break. Let's not make it a once-in-a-while thing." },
+      regular: { u: 180, sub: "You've learnt that taking a break is productive too." },
+      loyal: { u: 320, sub: "To the most relaxed person: you've officially entered your no-stress era." }
+    },
+    skin: {
+      nonbooker: { u: 0, sub: 'All plans, no skin investments.' },
+      light: { u: 60, sub: 'A little investment in your skin. Room for bigger returns!' },
+      regular: { u: 180, sub: "You're putting your money (and minutes) where your glow is." },
+      loyal: { u: 320, sub: "Now that's what we call investing in your glow. Your skin's got a serious VIP treatment!" }
+    },
+    km: {
+      nonbooker: { sub: "You could've saved all those kilometres if you'd chosen convenience." },
+      light: { sub: 'A few kilometres saved. Imagine how many more you could!' },
+      regular: { sub: "Look at all those kilometres you didn't have to travel. Now that's convenience!" },
+      loyal: { sub: 'Your home has become the ultimate beauty destination. The real YesMadam effect.' }
+    }
+  };
+  var ENDING = {
+    nonbooker: { persona: 'The Self-Care Procrastinator', badge: '0 BOOKINGS', stat: 'Still time to make it a different story.' },
+    light: { persona: 'The Occasional Indulger', badge: '1–2 BOOKINGS', stat: 'A good start, with room for more.' },
+    regular: { persona: 'The Self-Care Pro', badge: '3+ BOOKINGS', stat: 'You make self-care look easy.' },
+    loyal: { persona: 'The YesMadam Insider', badge: '7+ BOOKINGS', stat: 'You know the app better than we do.' }
+  };
+  var KEYS = ['intro', 'dullness', 'stress', 'skin', 'km', 'end'];
+  var WORDS = { dullness: 'Dullness.', stress: 'Stress.', skin: 'Skin Treatments.' };
+  var BADGE_PATH = '<svg aria-hidden="true" width="128" height="128" viewBox="0 0 132 132"><polygon points="66,4 80,16 98,10 104,28 122,34 116,52 128,66 116,80 122,98 104,104 98,122 80,116 66,128 52,116 34,122 28,104 10,98 16,80 4,66 16,52 10,34 28,28 34,10 52,16" fill="#B8123F"/><circle cx="66" cy="66" r="50" fill="none" stroke="#FFF6F2" stroke-width="1.5" stroke-dasharray="3 4"/></svg>';
+
+  var state = { slide: 0, cohort: 'nonbooker', introAns: null };
+  var app = document.getElementById('phone');
+
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+  function render() {
+    var key = KEYS[state.slide];
+    var isIntro = key === 'intro', isEnd = key === 'end', isKm = key === 'km';
+    var isMetric = !isIntro && !isEnd;
+    var c = state.cohort;
+    var h = '';
+
+    // top: logo + cohort chips
+    h += '<div class="top"><div class="logo"><span>YES</span> MADAM</div><div class="chips" role="group" aria-label="Preview cohort">';
+    COHORTS.forEach(function (x) {
+      h += '<button class="chip' + (x.id === c ? ' on' : '') + '" data-cohort="' + x.id + '" aria-pressed="' + (x.id === c) + '">' + esc(x.label) + '</button>';
+    });
+    h += '</div></div>';
+
+    // progress
+    h += '<div class="prog" role="progressbar" aria-valuemin="1" aria-valuemax="6" aria-valuenow="' + (state.slide + 1) + '">';
+    for (var i = 0; i < 6; i++) h += '<div class="' + (i <= state.slide ? 'on' : '') + '"></div>';
+    h += '</div>';
+
+    h += '<div class="body">';
+
+    if (isIntro) {
+      var introDone = state.introAns !== null;
+      h += '<div class="intro">';
+      h += '<div class="eyebrow red rise">2026 YEAR WRAPPED</div>';
+      h += '<h1 class="statement rise">' + esc(INTRO[c].statement) + '</h1>';
+      h += '<div class="zero slam drift" aria-hidden="true" style="font-size:230px;height:200px;margin-top:6px;display:flex;align-items:center;justify-content:center">0</div>';
+      if (!introDone) {
+        h += '<div class="rise" style="margin-top:6px;width:100%"><div style="font-size:14px;color:#6B4B54;margin-bottom:10px">Tap to confirm.</div>';
+        h += '<div class="btnrow"><button class="outline" data-ans="yes">Yes</button><button class="outline" data-ans="no">No</button></div></div>';
+      } else {
+        h += '<div style="width:100%">';
+        h += '<p class="rise" style="margin:0;font-size:15px;font-weight:700;color:#B8123F">' + esc(REPLY[state.introAns]) + '</p>';
+        h += '<h2 class="rise" style="margin:10px 0 0;font-family:\'Playfair Display\',Georgia,serif;font-style:italic;font-weight:900;font-size:28px;line-height:1.1;color:#4B0F20">' + esc(NAME) + ', here is your year in zeros.</h2>';
+        h += '<p class="rise" style="margin:10px 0 0;font-size:16px;line-height:1.45">' + esc(INTRO[c].sub) + '</p>';
+        h += '</div>';
+      }
+      h += '</div>';
+    }
+
+    if (isMetric) {
+      var cp = COPY[key][c];
+      var heroBig = '0';
+      h += '<div class="eyebrow rise" style="margin-top:20px">YOUR 2026 IN ZEROS</div>';
+      h += '<div class="zero slam" aria-hidden="true" style="font-size:240px;height:188px;margin-top:8px;margin-left:-6px">' + heroBig + '</div>';
+      h += '<h1 class="word rise" style="font-size:' + (key === 'skin' ? '34px' : '46px') + '">' + esc(WORDS[key]) + '</h1>';
+      h += '<p class="sub rise">' + esc(cp.sub) + '</p>';
+      var label = key === 'stress' ? 'Your relaxation time' : (key === 'skin' ? 'Your advanced beauty time' : 'Your beauty time');
+      var bars = [
+        { label: label, val: cp.u + ' minutes', w: Math.round(cp.u / MAXM * 100), color: '#B8123F' },
+        { label: 'The average', val: AVG + ' minutes', w: Math.round(AVG / MAXM * 100), color: '#E9B8C4' }
+      ];
+      h += '<div class="bars rise">';
+      bars.forEach(function (b) {
+        h += '<div><div class="bar-h"><span>' + esc(b.label) + '</span><span>' + esc(b.val) + '</span></div>';
+        h += '<div class="bar"><i style="width:' + b.w + '%;background:' + b.color + '"></i></div></div>';
+      });
+      h += '</div>';
+    }
+
+    if (isKm) {
+      h += '<div class="eyebrow rise" style="margin-top:20px">YOUR 2026 IN ZEROS</div>';
+      h += '<div class="zero slam" aria-hidden="true" style="font-size:150px;height:120px;margin-top:8px;margin-left:-6px;white-space:nowrap">0km</div>';
+      h += '<p class="sub rise">' + esc(COPY.km[c].sub) + '</p>';
+      h += '<div class="km rise"><small>THE AVERAGE PERSON SAVED</small><b>' + esc(KM_AVG) + '</b></div>';
+    }
+
+    if (isEnd) {
+      var e = ENDING[c];
+      h += '<div class="end">';
+      h += '<div class="eyebrow red rise" style="margin-top:14px">YOUR 2026 BADGE</div>';
+      h += '<div class="badge slam" role="img" aria-label="' + esc(e.badge) + ' badge">' + BADGE_PATH + '<div>' + esc(e.badge) + '</div></div>';
+      h += '<h1 class="ptitle rise">' + esc(e.persona) + '</h1>';
+      h += '<p class="pstat rise">' + esc(e.stat) + '</p>';
+      h += '<div class="ticket rise"><div class="l"><small>YESMADAM WRAPPED · 2026</small><h3>' + esc(e.persona) + '</h3><p>' + esc(NAME) + ' · ' + esc(e.badge) + '</p></div>';
+      h += '<div class="r"><b>0</b><span>ZEROS</span></div></div>';
+      h += '<p class="shareline rise">Share your card and let the group chat see where you landed.</p>';
+      h += '</div>';
+    }
+
+    h += '</div>';
+
+    // nav
+    h += '<div class="nav">';
+    if (isEnd) {
+      h += '<div class="pair"><button class="o">Share my card</button><button class="s">Book my next visit</button></div>';
+    } else {
+      var canNext = !isIntro || state.introAns !== null;
+      h += '<div class="navrow">';
+      if (state.slide > 0) h += '<button class="back" aria-label="Previous slide" data-nav="back"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>';
+      if (canNext) {
+        var label2 = isIntro ? "Let's see the zeros" : (isKm ? 'See my badge' : 'Next');
+        h += '<button class="solid" data-nav="next">' + esc(label2) + '</button>';
+      }
+      h += '</div>';
+    }
+    h += '</div>';
+
+    app.innerHTML = h;
+  }
+
+  app.addEventListener('click', function (ev) {
+    var t = ev.target.closest('button');
+    if (!t) return;
+    if (t.dataset.cohort) { state.cohort = t.dataset.cohort; state.introAns = null; render(); return; }
+    if (t.dataset.ans) { state.introAns = t.dataset.ans; render(); return; }
+    if (t.dataset.nav === 'next') { state.slide = state.slide < 5 ? state.slide + 1 : 0; state.introAns = state.slide === 0 ? null : state.introAns; render(); return; }
+    if (t.dataset.nav === 'back') { if (state.slide > 0) state.slide -= 1; render(); return; }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
